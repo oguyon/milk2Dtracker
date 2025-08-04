@@ -1,0 +1,4 @@
+/home/oguyon/src/milk2Dtracker/build/CMakeFiles/writer.dir
+/home/oguyon/src/milk2Dtracker/build/CMakeFiles/reader.dir
+/home/oguyon/src/milk2Dtracker/build/CMakeFiles/edit_cache.dir
+/home/oguyon/src/milk2Dtracker/build/CMakeFiles/rebuild_cache.dir
